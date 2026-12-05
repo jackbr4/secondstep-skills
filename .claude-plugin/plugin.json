@@ -1,0 +1,11 @@
+{
+  "name": "secondstep-coo",
+  "displayName": "COO Decision Partner by The Second Step",
+  "description": "A COO-style decision partner for operational, scaling, org-design and founder-handoff decisions. Turns a messy situation into a clear recommendation, a 30/60/90-day plan with owners, and honest risks.",
+  "version": "1.0.0",
+  "author": { "name": "The Second Step", "url": "https://yoursecondstep.com" },
+  "homepage": "https://yoursecondstep.com",
+  "repository": "https://github.com/jackbr4/secondstep-skills",
+  "license": "MIT",
+  "keywords": ["operations", "coo", "decision-making", "scaling", "strategy", "startups"]
+}

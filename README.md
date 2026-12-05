@@ -26,14 +26,14 @@ Most operational decisions don't fail because the answer was hard. They fail bec
 ## How to install it
 
 **Claude (web, desktop, mobile)**
-1. Download `coo-decision-partner.zip` from this repo's [Releases](../../releases), or zip the `coo-decision-partner` folder yourself.
+1. Download `coo-decision-partner.zip` from this repo's [Releases](../../releases), or zip the `skills/coo-decision-partner` folder yourself.
 2. In Claude, go to **Settings → Capabilities → Skills** and upload it.
 3. Start a new chat and describe your decision. The skill loads automatically.
 
 **Claude Code**
 ```
 /plugin marketplace add jackbr4/secondstep-skills
-/plugin install coo-decision-partner@secondstep-skills
+/plugin install secondstep-coo@secondstep-skills
 ```
 
 ## License
@@ -52,6 +52,8 @@ The skill makes decisions using a small set of operating principles:
 Its default values are customer outcomes first, ownership and accountability, and no surprises. You can edit any of this in `SKILL.md` to match how you lead.
 
 ## Good to know
+
+- **What it runs:** nothing. This plugin contains a single skill made of written instructions. It runs no code, connects to no servers, and sends no data anywhere.
 
 - **It won't make things up.** Unknowns are marked "to validate", and it only uses your examples when you supply them.
 - **You own the decision.** Use it to think faster and more clearly, not to think for you. You should be able to defend every call without it.
