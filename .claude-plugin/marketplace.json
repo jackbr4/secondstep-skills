@@ -1,0 +1,15 @@
+{
+  "name": "secondstep-skills",
+  "owner": { "name": "The Second Step", "url": "https://yoursecondstep.com" },
+  "metadata": { "description": "Operator skills for Claude from The Second Step", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "coo-decision-partner",
+      "source": "./",
+      "description": "A COO-style decision partner for operational, scaling, org-design and founder-handoff decisions.",
+      "version": "1.0.0",
+      "strict": false,
+      "skills": ["./coo-decision-partner"]
+    }
+  ]
+}
